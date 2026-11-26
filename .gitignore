@@ -1,0 +1,15 @@
+# instalador do Recordly baixado só para comparação (não faz parte do projeto)
+download/
+
+# Python
+__pycache__/
+*.pyc
+
+# saídas de teste e builds locais
+*.mp4
+*.mkv
+*.png
+!docs/*.png
+dist/
+build/
+*.zip
